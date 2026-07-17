@@ -14,6 +14,7 @@ The project demonstrates practical implementation of full-stack web development 
 <b>Degree:</b> Bachelor of Technology (B.Tech)<br />
 <b>Branch:</b> Information Technology<br />
 <b>University:</b> Manipal University Jaipur<br />
+ <b> Email:</b> Contact2mohityadav@gmail.com<br />
 <b>Major Project:</b> E-Commerce App for Online Shopping Application<br />
 </p>
 
